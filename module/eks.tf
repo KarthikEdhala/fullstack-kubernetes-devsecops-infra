@@ -88,7 +88,7 @@ resource "aws_eks_node_group" "spot-node" {
 
   scaling_config {
     desired_size = var.desired_capacity_spot
-    min_size     = var.min_capacity_spot
+    min_size     = var.min_capacity_spot  
     max_size     = var.max_capacity_spot
   }
 

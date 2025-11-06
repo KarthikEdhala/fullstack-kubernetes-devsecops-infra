@@ -19,7 +19,7 @@ pipeline {
         }
         stage('Git Pulling') {
             steps {
-                git branch: 'master', url: 'https://github.com/KarthikEdhala/Eks-Terraform.git'
+                git branch: 'master', url: 'https://github.com/KarthikEdhala/fullstack-kubernetes-devsecops-infra.git'
             }
         }
         stage('Init') {
